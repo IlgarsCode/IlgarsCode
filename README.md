@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋 I'm Ilgar Oruc
 
-<!--
-**IlgarsCode/IlgarsCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Economics Student**  
+💻 **Junior Backend Developer**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 📚 Economics student interested in software development  
+- ☕ Learning and building backend applications with **Java & Spring Boot**
+- 🗄️ Working with **PostgreSQL**
+- 🐳 Using **Docker** for containerization
+- 🌐 Basic knowledge of **HTML & CSS** (backend-oriented)
+- 🎯 Focused on learning by building real projects
+
+
+## 📌 Currently
+- 🔹 Improving backend skills
+- 🔹 Practicing REST API development
+- 🔹 Learning best practices step by step
+
+⭐ *Always learning, always improving*
