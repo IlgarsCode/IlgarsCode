@@ -1,7 +1,7 @@
 # Hi 👋 I'm Ilgar Oruc
 
 📓 **Economics Student**  
-💻 **Junior Backend Developer**
+💻 **Backend Developer**
 
 
 ## 🚀 About Me
