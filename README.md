@@ -2,7 +2,7 @@
 
 ### Backend Developer · Java & Spring Boot · Economics Student
 
-I build backend applications with **Java, Spring Boot and PostgreSQL**: secured REST APIs, server-rendered web apps and database-backed services, each with automated tests and documentation.
+I build backend applications with **Java, Spring Boot and PostgreSQL**: secured REST APIs, server-rendered web apps and database-backed services.
 
 ![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat&logo=springboot&logoColor=white)
@@ -12,7 +12,7 @@ I build backend applications with **Java, Spring Boot and PostgreSQL**: secured 
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
-**At a glance:** 5 public projects · 140 automated test cases across 3 of them · REST API, web app, console apps and a Telegram bot
+**At a glance:** 5 public projects · REST API, web app, console apps and a Telegram bot
 
 ---
 
@@ -24,8 +24,8 @@ I build backend applications with **Java, Spring Boot and PostgreSQL**: secured 
 Students register, take a timed exam, rank their preferred majors and receive a placement; administrators manage questions and approve results.
 - Stateless JWT authentication, BCrypt, role-based and ownership checks
 - Row-level locks prevent double start and double submit; a scheduled job closes expired sessions
-- Swagger UI, audit log, 28 unit and integration tests
-- *Spring Boot 3.5 · Spring Security · JPA · PostgreSQL · JUnit 5 · Mockito*
+- Swagger UI and audit log
+- *Spring Boot 3.5 · Spring Security · JPA · PostgreSQL*
 
 **[CarBook](https://github.com/IlgarsCode/Final-Project-Car-Book)** — Car rental web application with admin dashboard
 Customers browse cars, book through a cart → checkout → payment flow and receive email notifications. Payments are simulated.
@@ -39,16 +39,14 @@ Customers browse cars, book through a cart → checkout → payment flow and rec
 **[Bank App](https://github.com/IlgarsCode/Bank-App-PostgreSQL)** — Console banking application
 Savings and checking accounts with deposit, withdrawal and monthly interest, stored in PostgreSQL.
 - Layered design (UI → service → repository → database) with plain JDBC
-- Money handled with `BigDecimal`; injected `Clock` makes interest rules testable
-- 54 test cases (5 PostgreSQL integration tests run when a test database is configured)
-- *Java 17 · JDBC · PostgreSQL · JUnit 5*
+- Money handled with `BigDecimal`; interest is applied at most once per calendar month
+- *Java 17 · JDBC · PostgreSQL*
 
 **[OOP Car Simulator](https://github.com/IlgarsCode/OOP-Car-APP)** — Object-oriented model of gasoline and electric cars
 Drive, refuel, recharge and use autopilot, with domain rules that decide what is allowed.
 - Template Method, capability interfaces (`Refuelable`, `Rechargeable`), immutable `record`, custom exceptions
-- No I/O in the domain layer; the menu receives its input and output through the constructor, so it is testable
-- 58 test cases
-- *Java 17 · Maven · JUnit 5*
+- No I/O in the domain layer; the menu receives its input and output through the constructor
+- *Java 17 · Maven*
 
 **[Web Scraper Telegram Bot](https://github.com/IlgarsCode/Web-Scraper-Telegram-Bot)** — Product search bot for a demo store
 Send a product name and the bot replies with the photo, price, description, sizes and colors.
@@ -66,7 +64,6 @@ Send a product name and the bot replies with the photo, price, description, size
 | **Backend** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA / Hibernate, Bean Validation |
 | **Data** | PostgreSQL, JDBC, Flyway |
 | **Security** | JWT, BCrypt, role-based access, email OTP, rate limiting |
-| **Testing** | JUnit 5, Mockito, MockMvc |
 | **Tools** | Maven, Docker, Git, GitHub, Postman, Swagger / OpenAPI, IntelliJ IDEA |
 | **Also used** | Thymeleaf, Jsoup, Telegram Bot API |
 
@@ -85,7 +82,6 @@ Send a product name and the bot replies with the photo, price, description, size
 ## Currently
 
 - **Backend development:** designing, building and improving backend services with Spring Boot
-- **Quality assurance:** writing automated tests (JUnit 5, Mockito, MockMvc) and testing APIs with Postman
 - **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgars_code)
 - **Education:** studying Economics alongside software development
 
