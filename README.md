@@ -10,6 +10,7 @@ I build backend applications with **Java, Spring Boot and PostgreSQL**: secured 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 **At a glance:** 5 public projects · 140 automated test cases across 3 of them · REST API, web app, console apps and a Telegram bot
 
@@ -66,7 +67,7 @@ Send a product name and the bot replies with the photo, price, description, size
 | **Data** | PostgreSQL, JDBC, Flyway |
 | **Security** | JWT, BCrypt, role-based access, email OTP, rate limiting |
 | **Testing** | JUnit 5, Mockito, MockMvc |
-| **Tools** | Maven, Docker, Git, GitHub, Swagger / OpenAPI, IntelliJ IDEA |
+| **Tools** | Maven, Docker, Git, GitHub, Postman, Swagger / OpenAPI, IntelliJ IDEA |
 | **Also used** | Thymeleaf, Jsoup, Telegram Bot API |
 
 ---
@@ -84,7 +85,7 @@ Send a product name and the bot replies with the photo, price, description, size
 ## Currently
 
 - **Backend development:** designing, building and improving backend services with Spring Boot
-- **Quality assurance:** running QA tests on my projects, including unit and integration tests
+- **Quality assurance:** running QA tests on my projects: unit and integration tests, plus API testing with Postman
 - **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgars_code)
 - **Education:** studying Economics alongside software development
 
