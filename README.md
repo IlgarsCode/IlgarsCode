@@ -1,58 +1,100 @@
-# Hi 👋 I'm Ilgar Oruc
+# Hi, I'm Ilgar Oruc 👋
 
-**Backend Developer (Java & Spring Boot) · Economics Student**
+### Backend Developer · Java & Spring Boot · Economics Student
 
-I build backend applications with Java, Spring Boot and PostgreSQL: REST APIs with JWT security, server-rendered web apps, and database-backed services with automated tests.
-Below are the projects I have built, with what each one does and what it uses.
+I build backend applications with **Java, Spring Boot and PostgreSQL**: secured REST APIs, server-rendered web apps and database-backed services, each with automated tests and documentation.
 
-🇦🇿 *Azərbaycanca: İqtisadiyyat tələbəsiyəm, Java və Spring Boot ilə backend tətbiqləri yazıram.*
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
----
-
-## 🚀 Featured Projects
-
-| Project | What it is | Tech |
-|---|---|---|
-| [**EduRank API**](https://github.com/IlgarsCode/EduRank-API) | REST API for an online entrance exam and university admission: timed exam, major ranking, automatic placement, admin approval | Spring Boot 3.5, Spring Security + JWT, JPA, PostgreSQL, Swagger, 28 tests |
-| [**CarBook**](https://github.com/IlgarsCode/Final-Project-Car-Book) | Car rental web app: catalogue, cart → checkout → payment flow, email OTP, order emails, admin dashboard (payments are simulated) | Spring Boot 3.5, Thymeleaf, Spring Security, JPA, PostgreSQL, Flyway, Docker |
-| [**Bank App**](https://github.com/IlgarsCode/Bank-App-PostgreSQL) | Console banking app: savings/checking accounts, deposit, withdraw, monthly interest, data kept in PostgreSQL | Java 17, JDBC, PostgreSQL, `BigDecimal`, 54 test cases |
-| [**Web Scraper Telegram Bot**](https://github.com/IlgarsCode/Web-Scraper-Telegram-Bot) | Telegram bot that searches a demo store in real time and replies with photo, price, sizes and colors | Java 17, Jsoup, TelegramBots, concurrent scraping |
-
-### 🔒 ServisTap (private repository)
-The largest project I have worked on: a Spring Boot backend for a services platform with listings, moderation and an admin panel.
-Around **450 commits** since September 2026, **155 controllers**, **260+ Flyway migrations**, Docker setup, CI and a Render deployment.
-The code is private, but I am happy to talk about the architecture.
+**At a glance:** 5 public projects · 140 automated test cases across 3 of them · REST API, web app, console apps and a Telegram bot
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
+
+### Web and API
+
+**[EduRank API](https://github.com/IlgarsCode/EduRank-API)** — Online entrance exam and university admission system
+Students register, take a timed exam, rank their preferred majors and receive a placement; administrators manage questions and approve results.
+- Stateless JWT authentication, BCrypt, role-based and ownership checks
+- Row-level locks prevent double start and double submit; a scheduled job closes expired sessions
+- Swagger UI, audit log, 28 unit and integration tests
+- *Spring Boot 3.5 · Spring Security · JPA · PostgreSQL · JUnit 5 · Mockito*
+
+**[CarBook](https://github.com/IlgarsCode/Final-Project-Car-Book)** — Car rental web application with admin dashboard
+Customers browse cars, book through a cart → checkout → payment flow and receive email notifications. Payments are simulated.
+- No double booking: pessimistic row locks and overlap re-checks inside one transaction
+- Email OTP registration, login brute-force protection and rate limiting, CSRF protection
+- Flyway migrations, asynchronous HTML emails, Docker setup
+- *Spring Boot 3.5 · Thymeleaf · Spring Security · JPA · PostgreSQL · Flyway · Docker*
+
+### Core Java
+
+**[Bank App](https://github.com/IlgarsCode/Bank-App-PostgreSQL)** — Console banking application
+Savings and checking accounts with deposit, withdrawal and monthly interest, stored in PostgreSQL.
+- Layered design (UI → service → repository → database) with plain JDBC
+- Money handled with `BigDecimal`; injected `Clock` makes interest rules testable
+- 54 test cases (5 PostgreSQL integration tests run when a test database is configured)
+- *Java 17 · JDBC · PostgreSQL · JUnit 5*
+
+**[OOP Car Simulator](https://github.com/IlgarsCode/OOP-Car-APP)** — Object-oriented model of gasoline and electric cars
+Drive, refuel, recharge and use autopilot, with domain rules that decide what is allowed.
+- Template Method, capability interfaces (`Refuelable`, `Rechargeable`), immutable `record`, custom exceptions
+- No I/O in the domain layer; the menu receives its input and output through the constructor, so it is testable
+- 58 test cases
+- *Java 17 · Maven · JUnit 5*
+
+**[Web Scraper Telegram Bot](https://github.com/IlgarsCode/Web-Scraper-Telegram-Bot)** — Product search bot for a demo store
+Send a product name and the bot replies with the photo, price, description, sizes and colors.
+- Scrapes 12 catalog pages in parallel with a fixed thread pool
+- Each request runs on its own background thread, so the bot stays responsive
+- *Java 17 · Jsoup · TelegramBots · `ExecutorService`*
+
+---
+
+## Tech Stack
 
 | Area | Tools |
 |---|---|
-| Language | Java 17 |
-| Frameworks | Spring Boot 3.5, Spring MVC, Spring Security, Spring Data JPA / Hibernate |
-| Database | PostgreSQL, JDBC, Flyway migrations |
-| Security | JWT, BCrypt, role-based access, email OTP |
-| Testing | JUnit 5, Mockito, MockMvc |
-| API & tools | REST, Swagger / OpenAPI, Maven, Docker, Git & GitHub |
-| Other | Jsoup (web scraping), Telegram Bot API, Thymeleaf |
+| **Language** | Java 17 |
+| **Backend** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA / Hibernate, Bean Validation |
+| **Data** | PostgreSQL, JDBC, Flyway |
+| **Security** | JWT, BCrypt, role-based access, email OTP, rate limiting |
+| **Testing** | JUnit 5, Mockito, MockMvc |
+| **Tools** | Maven, Docker, Git, GitHub, Swagger / OpenAPI, IntelliJ IDEA |
+| **Also used** | Thymeleaf, Jsoup, Telegram Bot API |
 
 ---
 
-## 🎯 What I focus on
+## How I Work
 
-- Clear layered structure: controller → service → repository
+- Clear layers: controller → service → repository
 - Input validation and consistent error responses
-- Correct money handling with `BigDecimal`
-- Security: hashed passwords, ownership checks, secrets from environment variables
-- Writing down limitations honestly in every project README
+- Safe handling of money and concurrent requests
+- Secrets come from environment variables, never from the code
+- Every project has a README with its scope and known limitations
 
 ---
 
-## 📌 Currently
+## Currently
 
-- Building and improving backend services in **Spring Boot**
-- Adding more automated tests to my projects
-- Studying Economics and software development in parallel
+- Building and improving backend services with Spring Boot
+- Adding tests and documentation to my projects
+- Studying Economics alongside software development
 
-⭐ *Always learning, always building*
+---
+
+## Open To
+
+Internships, junior backend roles, freelance projects and collaboration.
+
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-ilgarscode%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ilgarscode@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-ilgars__code-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/ilgars_code)
+[![TikTok](https://img.shields.io/badge/TikTok-ilgarscode-000000?style=flat&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ilgarscode)
