@@ -83,9 +83,10 @@ Send a product name and the bot replies with the photo, price, description, size
 
 ## Currently
 
-- Building and improving backend services with Spring Boot
-- Adding tests and documentation to my projects
-- Studying Economics alongside software development
+- **Backend development:** designing, building and improving backend services with Spring Boot
+- **Quality assurance:** running QA tests on my projects, including unit and integration tests
+- **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgars_code)
+- **Education:** studying Economics alongside software development
 
 ---
 
@@ -94,6 +95,8 @@ Send a product name and the bot replies with the photo, price, description, size
 Internships, junior backend roles, freelance projects and collaboration.
 
 ## Contact
+
+Follow my backend content or reach out directly:
 
 [![Email](https://img.shields.io/badge/Email-ilgarscode%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ilgarscode@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-ilgars__code-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/ilgars_code)
