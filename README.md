@@ -85,7 +85,7 @@ Send a product name and the bot replies with the photo, price, description, size
 ## Currently
 
 - **Backend development:** designing, building and improving backend services with Spring Boot
-- **Quality assurance:** running QA tests on my projects: unit and integration tests, plus API testing with Postman
+- **Quality assurance:** writing automated tests (JUnit 5, Mockito, MockMvc) and testing APIs with Postman
 - **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgars_code)
 - **Education:** studying Economics alongside software development
 
