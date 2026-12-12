@@ -60,7 +60,7 @@ Send a product name and the bot replies with the photo, price, description, size
 
 | Area | Tools |
 |---|---|
-| **Language** | Java 17 |
+| **Language** | Java |
 | **Backend** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA / Hibernate, Bean Validation |
 | **Data** | PostgreSQL, JDBC, Flyway |
 | **Security** | JWT, BCrypt, role-based access, email OTP, rate limiting |
@@ -89,7 +89,7 @@ Send a product name and the bot replies with the photo, price, description, size
 
 ## Open To
 
-Internships, junior backend roles, freelance projects and collaboration.
+Internships, backend roles, freelance projects and collaboration.
 
 ## Contact
 
