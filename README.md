@@ -25,14 +25,14 @@ Students register, take a timed exam, rank their preferred majors and receive a 
 - Stateless JWT authentication, BCrypt, role-based and ownership checks
 - Row-level locks prevent double start and double submit; a scheduled job closes expired sessions
 - Swagger UI and audit log
-- *Spring Boot 3.5 · Spring Security · JPA · PostgreSQL*
+- *Spring Boot · Spring Security · JPA · PostgreSQL*
 
 **[CarBook](https://github.com/IlgarsCode/Final-Project-Car-Book)** — Car rental web application with admin dashboard
 Customers browse cars, book through a cart → checkout → payment flow and receive email notifications. Payments are simulated.
 - No double booking: pessimistic row locks and overlap re-checks inside one transaction
 - Email OTP registration, login brute-force protection and rate limiting, CSRF protection
 - Flyway migrations, asynchronous HTML emails, Docker setup
-- *Spring Boot 3.5 · Thymeleaf · Spring Security · JPA · PostgreSQL · Flyway · Docker*
+- *Spring Boot · Thymeleaf · Spring Security · JPA · PostgreSQL · Flyway · Docker*
 
 ### Core Java
 
@@ -40,19 +40,19 @@ Customers browse cars, book through a cart → checkout → payment flow and rec
 Savings and checking accounts with deposit, withdrawal and monthly interest, stored in PostgreSQL.
 - Layered design (UI → service → repository → database) with plain JDBC
 - Money handled with `BigDecimal`; interest is applied at most once per calendar month
-- *Java 17 · JDBC · PostgreSQL*
+- *Java · JDBC · PostgreSQL*
 
 **[OOP Car Simulator](https://github.com/IlgarsCode/OOP-Car-APP)** — Object-oriented model of gasoline and electric cars
 Drive, refuel, recharge and use autopilot, with domain rules that decide what is allowed.
 - Template Method, capability interfaces (`Refuelable`, `Rechargeable`), immutable `record`, custom exceptions
 - No I/O in the domain layer; the menu receives its input and output through the constructor
-- *Java 17 · Maven*
+- *Java · Maven*
 
 **[Web Scraper Telegram Bot](https://github.com/IlgarsCode/Web-Scraper-Telegram-Bot)** — Product search bot for a demo store
 Send a product name and the bot replies with the photo, price, description, sizes and colors.
 - Scrapes 12 catalog pages in parallel with a fixed thread pool
 - Each request runs on its own background thread, so the bot stays responsive
-- *Java 17 · Jsoup · TelegramBots · `ExecutorService`*
+- *Java · Jsoup · TelegramBots · `ExecutorService`*
 
 ---
 
