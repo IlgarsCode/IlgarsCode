@@ -82,7 +82,7 @@ Send a product name and the bot replies with the photo, price, description, size
 ## Currently
 
 - **Backend development:** designing, building and improving backend services with Spring Boot
-- **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgars_code)
+- **Content creation:** sharing backend development content on [TikTok](https://www.tiktok.com/@ilgarscode) and [Instagram](https://www.instagram.com/ilgarscode)
 - **Education:** studying Economics alongside software development
 
 ---
@@ -95,6 +95,8 @@ Internships, backend roles, freelance projects and collaboration.
 
 Follow my backend content or reach out directly:
 
-[![Email](https://img.shields.io/badge/Email-ilgarscode%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ilgarscode@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-ilgars__code-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/ilgars_code)
-[![TikTok](https://img.shields.io/badge/TikTok-ilgarscode-000000?style=flat&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ilgarscode)
+<p>
+  <a href="https://www.instagram.com/ilgarscode"><img src="assets/contact-insta.png" alt="Instagram: @ilgarscode" width="240"></a>
+  <a href="https://www.tiktok.com/@ilgarscode"><img src="assets/contact-tiktok.png" alt="TikTok: @ilgarscode" width="240"></a>
+  <a href="mailto:ilgarscode@gmail.com"><img src="assets/contact-email.png" alt="Email: ilgarscode@gmail.com" width="240"></a>
+</p>
